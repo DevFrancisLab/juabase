@@ -1,0 +1,11 @@
+{
+  "conversations": [
+    {
+      "id": "demo-1",
+      "title": "Product strategy brainstorm",
+      "messages": [
+        { "from": "ai", "text": "Hi — how can I help with your product strategy today?" }
+      ]
+    }
+  ]
+}

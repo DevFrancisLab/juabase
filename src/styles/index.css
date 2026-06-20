@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+body { background-color: theme('colors.background'); font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; color: theme('colors.primary'); }
+
+/* small helpers */
+.card { @apply bg-card rounded-xl shadow-sm border border-border; }
+
+/* Buttons */
+.btn { @apply inline-flex items-center justify-center px-4 py-2 rounded-md font-medium transition transform; }
+.btn-primary { @apply bg-accent text-white shadow-md hover:bg-hover hover:-translate-y-0.5; }
+.btn-ghost { @apply bg-white text-primary border border-border hover:bg-gray-50; }
+
+/* Sidebar items */
+.sidebar-item { @apply flex items-center gap-3 px-3 py-2 rounded-md text-white transition-colors; }
+.sidebar-item:hover { @apply bg-hover/20 transform -translate-y-0.5; }
+.sidebar-item-active { @apply bg-accent text-white; }
+
+/* Chat */
+.chat-bubble { @apply px-4 py-3 rounded-lg max-w-[78%]; }
+.chat-bubble-ai { @apply bg-white text-primary border border-border; }
+.chat-bubble-user { @apply bg-accent text-white; }
+
+/* typing indicator */
+.typing-dots { display: inline-block }
+.typing-dots span { display: inline-block; width: 6px; height: 6px; margin: 0 2px; background: #cbd5e1; border-radius: 50%; animation: typing 1s infinite; }
+.typing-dots span:nth-child(2) { animation-delay: 0.15s }
+.typing-dots span:nth-child(3) { animation-delay: 0.3s }
+@keyframes typing { 0% { transform: translateY(0) } 50% { transform: translateY(-6px) } 100% { transform: translateY(0) } }
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+	.card { border-radius: 12px; }
+}
